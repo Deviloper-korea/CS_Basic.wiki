@@ -1,4 +1,3 @@
-# Mac Terminal 기본 명령어
 
 * **ls**
 	* 디렉토리 조회하기 (list)
