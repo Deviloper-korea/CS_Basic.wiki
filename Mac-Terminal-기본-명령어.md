@@ -5,7 +5,7 @@
 	* 해당 디렉토리로 이동 (change directory)
 * **cd ..**
 	* 상위 디렉토리로 이동
-* **cd or cd ~**
+* **cd** **or** **cd** **~**
 	* 홈 디렉토리로 이동
 * **mkdir**
 	* 새로운 디렉토리 생성 (make directory)
