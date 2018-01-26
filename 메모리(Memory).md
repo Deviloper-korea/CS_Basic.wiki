@@ -10,7 +10,7 @@
 
 CPU에 가까운 순서대로 레지스터(CPU) - 캐시 메모리 - 주기억장치 - 보조기억장치로 나눌 수 있다. <br/>
 
-![picture](desktop/picture.png)
+![picture](desktop/picture.png) <br/>
 (이러한 요건들의 적절한 상호 조정을 통해 필요한 기억장치를 사용한다.)<br/>
 
 
