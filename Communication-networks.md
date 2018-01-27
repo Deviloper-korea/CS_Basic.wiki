@@ -19,9 +19,9 @@
 
 ## 데이터 전송 방식에 의한 분류
  - Switching Network(교환 네트워크)
-   Circuit Switching Network(회선 교환 네트워크)
-   Packet Switching Network(패킷 교환 네트워크)
-   Message Switching Network(메시지 교환 네트워크)
+   * Circuit Switching Network(회선 교환 네트워크)
+   * Packet Switching Network(패킷 교환 네트워크)
+   * Message Switching Network(메시지 교환 네트워크)
  - Broadcast Network(방송 네트워크)
 
 ## 네트워크 크기에 대한 분류
