@@ -1,8 +1,8 @@
 # [User-level threads]
--
+
 
 ## 특징
--
+
 
 * User-Level threads는 응용 프로그램과 Link/Load가 되는 라이브러리로 구현되어집니다. 이 라이브러리에 동기화, 스케줄링 기능을 모두 담고 있습니다. 
 
@@ -11,11 +11,11 @@
 * 프로세스마다 런타임 라이브러리의 Copy가 호출되므로 스케줄링 정책을 프로세스마다 달리 취할 수 있으며, 
 
 ## 장점
--
+
 각 Thread마다 time quantum을 소모할 필요 없고, 런타임 라이브러리가 context를 유지하기때문에  switching(커널모드와 사용자모드의 전환)을 할 필요가 없습니다. 그래서 User-Level Threads는 빠르고, 매우 효율적입니다. 
 
 ## 단점
--
+
 * Blocking System Calls
 Blocking function이란 처리가 완료되지않으면 return되지 않는 함수인데, 만약 특정 Thread에서 Blocking이 되어 버리면, 전체 process가 Blocking이 되어버립니다. 이런 이유로 운영체제가 제공하는 non-blocking 함수들만 사용해야 하며, 사용 빈도가 높은 함수(read,select,wait,...)들은 해당 함수의 non-blocking 버젼으로 대체해야할 필요가 있습니다. 
 
