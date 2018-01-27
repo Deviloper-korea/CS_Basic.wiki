@@ -1,5 +1,5 @@
 # [User-level threads]
-![default](https://user-images.githubusercontent.com/17680239/35470051-4dedd6a8-0385-11e8-8968-c603ef7c5d69.jpg)
+![default](https://user-images.githubusercontent.com/17680239/35470079-c50cf73c-0385-11e8-982a-b213f7b922f7.jpg)
 ## 특징
 
 
@@ -30,3 +30,17 @@ User-Level에서 이것을 구현하기란 상당히 어렵습니다. Timeslice�
 * 프로세스내의 한 쓰레드가 커널로 진입하는 순간 나머지 쓰레드들이 모두 정지된다. 커널이 쓰레드의 존재를 알지 못하기 때문이다.
 
 * CPU가 아무리 많더라고 커널 모드에서 쓰레드 단위로 스케줄이 안되므로 각 CPU에 효율적으로 쓰레드를 배당할 수 없는 문제가 있다. (커널쓰레드는 프로세스 단위로만 배당이 되기 때문이다.)
+
+# [Kernel Level Thread]
+![default](https://user-images.githubusercontent.com/17680239/35470051-4dedd6a8-0385-11e8-8968-c603ef7c5d69.jpg)
+
+## 특징
+* 쓰레드를 kernal에서 관리한다. 
+
+## 장점 
+* kernel-level에 있는 Threads는 독립적으로 스케줄되므로 특정 Thread에서의 Blocking이 process로 전파되지 않는다. 그래서 Blocking System Calls 이용할 수 있습니다. 또한 각 Threads끼리 Signal을 주고 받을 수 있습니다. 
+
+* 가장큰 장점은 멀티프로세서의 장점을 활용할 수 있다는 것이다. 
+
+## 단점
+* Kernel-level threads는 안정성에 비해서 너무 느리다는게 큰 단점이다. 바로 Thread Context-Switch 때문이다. 10배정도 느리다
