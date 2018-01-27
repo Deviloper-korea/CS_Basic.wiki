@@ -1,5 +1,5 @@
 # [User-level threads]
-/
+------
 
 User-Level threads는 응용 프로그램과 Link/Load가 되는 라이브러리로 구현되어집니다. 이 라이브러리에 동기화, 스케줄링 기능을 모두 담고 있습니다. 
 
