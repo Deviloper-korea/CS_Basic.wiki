@@ -24,6 +24,7 @@
 * 선택 정렬은 정렬되지 않은 데이터들에 대해 가장 작은 데이터를 찾아 가장 앞의 데이터와 교환해나가는 방식이다.<br/>
 <br/>
 1) 가장 작은 데이터인 1을 가장 앞에 위치한 15와 교환한다. 가장 작은 데이터가 가장 앞에 위치하게 된다.<br/>
+![](<a href="http://tinypic.com?ref=6eoxhh" target="_blank"><img src="http://i64.tinypic.com/6eoxhh.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
 ![]([IMG]http://i64.tinypic.com/6eoxhh.jpg[/IMG])
 ![]([IMG]http://i64.tinypic.com/6eoxhh.jpg[/IMG])<br/>
 2) 첫 번째 데이터를 제외한 나머지 데이터에서 가장 작은 데이터인 3을 두 번째 데이터인 11과 교환한다.<br/>
