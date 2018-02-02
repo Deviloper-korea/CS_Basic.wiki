@@ -25,6 +25,7 @@
 <br/>
 1) 가장 작은 데이터인 1을 가장 앞에 위치한 15와 교환한다. 가장 작은 데이터가 가장 앞에 위치하게 된다.<br/>
 ![](<a href="http://tinypic.com?ref=6eoxhh" target="_blank"><img src="http://i64.tinypic.com/6eoxhh.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+
 <br/>
 2) 첫 번째 데이터를 제외한 나머지 데이터에서 가장 작은 데이터인 3을 두 번째 데이터인 11과 교환한다.<br/>
 ![](<a href="http://tinypic.com?ref=nfrzgg" target="_blank"><img src="http://i65.tinypic.com/nfrzgg.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)<br/>
@@ -42,6 +43,7 @@
 <br/>
 1) 두 번째 데이터 11과 바로 앞에 위치한 15의 크기를 비교한다. 두 번째 데이터가 작으므로 15를 한 칸 뒤로 보내고 11을 15 앞에 위치시킨다.<br/>
 ![](<a href="http://tinypic.com?ref=2hqry2h" target="_blank"><img src="http://i68.tinypic.com/2hqry2h.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)<br/>
+<a href="http://tinypic.com?ref=2hqry2h" target="_blank"><img src="http://i68.tinypic.com/2hqry2h.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 2)세 번째 데이터인 1과 앞에 위치한 11, 15의 크기를 비교한다. 1이 가장 작으므로 11과 15를 한 칸씩 뒤로 보내고 1을 가장 앞에 위치시킨다.<br/>
 ![](http://dbscthumb.phinf.naver.net/3523_000_1/20141020113523531_M6V2O4C1A.jpg/ka7_126_i3.jpg?type=w530_fst_n&wm=Y)<br/>
